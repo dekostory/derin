@@ -30,6 +30,7 @@ body {
 }
 
 #status, #status-splash, #status-progress {
+	accent-color: #f0b44a;
 	position: absolute;
 	left: 0;
 	right: 0;
@@ -41,6 +42,7 @@ body {
 }
 
 #status {
+	background: radial-gradient(ellipse at 50% 40%, #2a1d14 0%, #0d0a0f 70%) !important;
 	background-color: #0d0a0f;
 	display: flex;
 	flex-direction: column;
@@ -110,7 +112,11 @@ body {
 		<div id="status">
 			<img id="status-splash" class="show-image--true fullsize--false use-filter--true" src="index.png" alt="">
 			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
+			<div id="status-notice"></div><div id="derin-ipucu" style="position:absolute;left:0;right:0;bottom:12%;text-align:center;font-family:system-ui,-apple-system,sans-serif;color:#d8c8b0;font-size:15px;padding:0 24px;transition:opacity .5s"></div>
+<script>
+(function(){var l=["Fener değdiği kayayı kendisi kazar: parmağını sürükle","Parlayan noktalara vur: ısı kritiklerle yükselir","\u201cAşağıda bir şey nefes alıyor.\u201d \u2014 Halil, 1926","Bekçi yorulunca Kalp Taşı'na vur","Gece oynarsan madende mantarlar parlar, Ay Taşları belirir","Madencileri sefere gönder: dönünce ganimet getirirler","İlk açılış biraz sürer; sonra oyun telefonuna kaydolur ve hızlı açılır"];
+var i=0,e=document.getElementById('derin-ipucu');function g(){if(!document.getElementById('status')){return;}e.style.opacity=0;setTimeout(function(){e.textContent=l[i%l.length];e.style.opacity=1;i++;},500);}g();setInterval(g,3500);})();
+</script>
 		</div>
 
 		<script>
@@ -134,7 +140,7 @@ if ("serviceWorker" in navigator) {
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2819032,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2996680,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
